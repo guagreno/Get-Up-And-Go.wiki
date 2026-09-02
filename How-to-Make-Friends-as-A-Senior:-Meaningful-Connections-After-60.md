@@ -836,7 +836,7 @@ Safety is key, especially when trying new groups or digital meetups:
 
 **Building Consistency: The Key to Lasting Friendships**
 
-Consistency is the secret ingredient. Regular attendance at group events, sending follow-up messages, or inviting someone for coffee can quickly turn acquaintances into friends. Don’t be discouraged by initial nerves; most seniors are just as eager to connect as you are.
+Consistency is the secret ingredient. Regular attendance at group events, sending follow-up messages, or inviting someone for coffee can quickly turn acquaintances into friends. Don’t be discouraged by initial nerves; most seniors are just as eager to connect as you are. If you want to start such connection [**contact us**](https://guag.co/contact-us/) at **[415] 407-9605** or mail us at [**info@guag.co**](mailto:info@guag.co).
 
 **Frequently Asked Questions**
 
