@@ -43,7 +43,8 @@ You might be wondering: Where do I even start? Here’s a simple step-by-step ap
 Seniors who take the first step often find that it’s easier and more rewarding than they anticipated.
 
 <img width="980" height="620" alt="imgi_3_4-2" src="https://github.com/user-attachments/assets/b9151a32-b4bc-4f25-9497-a8048b2209a2" />
-Benefits Beyond Socializing
+
+**Benefits Beyond Socializing**
 
 Joining meetup groups is about more than just having company. Here’s what seniors regularly report:
 
