@@ -87,7 +87,7 @@ Yes, most groups meet in public places like community centers, libraries, or par
 
 Local senior centers, libraries, and churches often post flyers or have bulletin boards. You can also ask staff directly for recommendations.
 
-3. Can I join a group if I have limited mobility?
+**3. Can I join a group if I have limited mobility?**
 
 Absolutely! There are many meetup groups focused on seated activities, like book clubs, crafts, or discussion circles.
 
