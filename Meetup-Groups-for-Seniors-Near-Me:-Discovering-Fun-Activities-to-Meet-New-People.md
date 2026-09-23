@@ -1,6 +1,6 @@
 _**Meetup groups for seniors near me provide a vibrant way to connect with others and enjoy fun activities to meet new people. From walking clubs to cooking classes, these groups can enhance your social, mental, and physical health.**_
 
-Did you know that according to AARP, nearly 1 in 3 adults over age 45 report feeling lonely? That’s a staggering statistic, especially when you realize how crucial social connections are for happiness and well-being. Fortunately, [**Meetup Groups for Seniors Near Me**](https://guag.co/) are providing a modern, enjoyable solution to this challenge. Whether you’re retired, semi-retired, or simply looking for a new circle of friends, these local groups offer countless fun activities to meet new people—from book clubs to outdoor adventures. 
+Did you know that according to AARP, nearly 1 in 3 adults over age 45 report feeling lonely? That’s a staggering statistic, especially when you realize how crucial social connections are for happiness and well-being. Fortunately, [**Meetup Groups for Seniors Near Me**](https://letsgetupandgo.com/) are providing a modern, enjoyable solution to this challenge. Whether you’re retired, semi-retired, or simply looking for a new circle of friends, these local groups offer countless fun activities to meet new people—from book clubs to outdoor adventures. 
 
 **The Rise of Senior Meetup Groups: A New Era of Social Connection**
 
@@ -18,7 +18,7 @@ Curious about what’s available? Here’s a quick look at some popular options:
 
 •**Gardening Circles:** Swap tips and share your love for plants.
 
-• **Travel Meetups:** [**Plan Group Trips**](https://guag.co/travel/) or day excursions with fellow adventurers.
+• **Travel Meetups:** [**Plan Group Trips**](https://letsgetupandgo.com/travel/) or day excursions with fellow adventurers.
 
 • **Cooking Classes:** Learn new recipes and enjoy meals together.
 
@@ -76,7 +76,7 @@ Here are some practical tips to maximize your experience:
 
 • **Follow Up:** Don’t hesitate to invite new acquaintances for coffee or a future event.
 
-Whether you’re looking for exercise, creativity, or simply a good laugh, meetup groups for seniors near me can offer countless fun activities to meet new people who share your zest for life. Visit Get Up and Go to explore local activities, or [**Contact**](https://guag.co/contact-us/) us at **415-407-9605** or [**carolann@guag.co**](mailto:carolann@guag.co).
+Whether you’re looking for exercise, creativity, or simply a good laugh, meetup groups for seniors near me can offer countless fun activities to meet new people who share your zest for life. Visit Get Up and Go to explore local activities, or [**Contact**](https://letsgetupandgo.com/contact-us/) us at **415-407-9605** or [**carolann@guag.co**](mailto:carolann@guag.co).
 
 **Frequently Asked Questions**
 
