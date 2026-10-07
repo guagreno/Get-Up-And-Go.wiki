@@ -3,7 +3,7 @@ _**This can help older adults get the much-needed exercise that walking or hikin
 <img width="2048" height="1366" alt="imgi_64_6" src="https://github.com/user-attachments/assets/2806ff92-d9b6-4506-9d1b-2ba7f1e09145" />
 
 
-Exploring the outdoors can be more enjoyable with good company, shared interests, and a little motivation. [**Meetup Groups for Hiking**](https://guag.co/activities/) are bringing a fresh perspective to adventure and helping people of varying ages and experience levels to discover, connect, and have fun outside.
+Exploring the outdoors can be more enjoyable with good company, shared interests, and a little motivation. [**Meetup Groups for Hiking**](https://letsgetupandgo.com/activities/) are bringing a fresh perspective to adventure and helping people of varying ages and experience levels to discover, connect, and have fun outside.
 
 **Discover New Trails with Confidence**
 
@@ -33,8 +33,8 @@ Before signing up for or visiting a meetup, make sure it has a fitness level and
 
 **Conclusion**
 
-[**Group Hiking Activities**](https://guag.co/) are making it easier than ever to make friends, discover new trails with confidence, and form better outdoor habits.
+[**Group Hiking Activities**](https://letsgetupandgo.com/) are making it easier than ever to make friends, discover new trails with confidence, and form better outdoor habits.
 
 **Ready to Explore?**
 
-Find your local hiking or walking meetup group, pick a trail, and invite a friend to join you today. Mail us at [**info@guag.co**](mailto:info@guag.co) or call us [415]407-9605.
+Find your local hiking or walking meetup group, pick a trail, and invite a friend to join you today. Mail us at [**info@letsgetupandgo.com**](mailto:info@letsgetupandgo.com) or **Call Us [415]407-9605**.
