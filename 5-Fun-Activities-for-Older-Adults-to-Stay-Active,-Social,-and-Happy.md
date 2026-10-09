@@ -2,7 +2,7 @@
 
 <img width="768" height="982" alt="imgi_20_Lifestyle-Merchandise-That-Fits-the-Way-You-Live-1-768x982" src="https://github.com/user-attachments/assets/00ea0383-ee91-4b3f-bcdd-7a910e04204a" />
 
-Staying active and social is vital to any population, and seniors are no exception. Enjoyable [**Activities for Older Adults**](https://guag.co/activities/) can help them stay in shape, make new friends, and learn new things. There are many activities for seniors at home and outside that promote movement, socialisation, and leisure. Let’s discuss them below.
+Staying active and social is vital to any population, and seniors are no exception. Enjoyable [**Activities for Older Adults**](https://letsgetupandgo.com/activities/) can help them stay in shape, make new friends, and learn new things. There are many activities for seniors at home and outside that promote movement, socialisation, and leisure. Let’s discuss them below.
 
 **Join a walking group**
 
@@ -14,7 +14,7 @@ Arts and crafts are universal activities for people of all ages. Seniors can rel
 
 **Try a group fitness class**
 
-Seniors can join a group fitness class to try different types of exercise. Dancing, aerobics, chair yoga or stretching, water exercises, and other fitness activities can be performed in a senior fitness group. Older adults have to choose the type of exercise that would suit their health and lifestyle. It is advisable to consult a specialist before joining a fitness group for older adults. Attending a group fitness class is one of the most [**Fun Activities for Older Adults**](https://guag.co/) since it combines exercise and socialisation.
+Seniors can join a group fitness class to try different types of exercise. Dancing, aerobics, chair yoga or stretching, water exercises, and other fitness activities can be performed in a senior fitness group. Older adults have to choose the type of exercise that would suit their health and lifestyle. It is advisable to consult a specialist before joining a fitness group for older adults. Attending a group fitness class is one of the most [**Fun Activities for Older Adults**](https://letsgetupandgo.com/) since it combines exercise and socialisation.
 
 **Play games and join clubs**
 
@@ -30,4 +30,4 @@ Daily activities for seniors at home and outside can be as easy as going for wal
 
 **Take the First Step Today**
 
-Choose one fun activity for older adults that you have always wanted to try and begin doing it this week. You can also find a new hobby or meet new people and have fun while doing it. Whatever you decide, it will definitely make your days more interesting and full of positive experiences. If you would like to explore our available activities and opportunities, please reach out to us at **[415]407-9605** or email us [**info@guag.co**](mailto:info@guag.co).
+Choose one fun activity for older adults that you have always wanted to try and begin doing it this week. You can also find a new hobby or meet new people and have fun while doing it. Whatever you decide, it will definitely make your days more interesting and full of positive experiences. If you would like to explore our available activities and opportunities, please **Reach Out to Us At** **[415]407-9605** or **Email** **[info@letsgetupandgo.com](mailto:info@letsgetupandgo.com)**.
